@@ -1,0 +1,48 @@
+Team Agreement
+
+Name                       ID                 Roles                      Responsibility
+Tsz Ying CHUNG           0956929          Scrum Master        Facilitate the team and product owner
+Hui LI                   1385205          Product Owner    Represents the client (the lecturer) to assure product quality
+Zihang WANG              1311118           Team Member                Be a good team member
+Chao ZHANG               1312143           Team Member                Be a good team member
+
+
+Code of Conduct:  
+As a project team, we will:
+*  Respect each other in all manners
+*  Make sure the project will be completed in time
+*  Make sure the final product meet clients’ requirements 
+* Make sure all the related files are well-protected within the team
+Participation: We will:
+*  Make sure each task is allocated properly and reasonably
+*  Make sure every member is fully aware of the assigned tasks
+*  Make sure each member can participate in group brainstorming and planning
+Communication: We will:   
+*  Have at least one face-to-face meeting every week 
+*  Be active in sharing ideas with each other
+*  Utilize suitable tools (e.g., Google Doc and Github) to share files and control process
+*  Utilize suitable IM tools (e.g., Messenger and Whatsapp) for daily communications
+Problem Solving: We will:
+*  Not blame anyone when anything goes wrong. 
+*  Think critically all the time
+*  Help each other when facing challenges
+*  Be honest and open when having difficulties with assigned tasks
+*  Solve problems as a group, not as individuals
+Meeting Guidelines: We will:
+*  Make sure meeting schedule is well-arranged
+*  Make sure each meeting is well-organized and guided
+*  Make sure all the meeting histories are recorded and maintained
+*  Make sure each group member can fully express himself/herself during each meeting
+
+Frequency of communication
+We have established a Facebook messenger group exclusively for the project and it will be the main channel for us to process daily communication (since we are planning to choose Scrum as the approach for this project, so it is necessary to have daily report from each group member via Facebook) and distance meetings since it provide us with no time delay to seek for help and update with each other.. Additionally, we will also have face-to-face meeting at least once per week to discuss aroused problems and teamwork on some co-operative tasks
+
+Mechanism adopted for work allocation
+When we are allocating work to each member, we will firstly look into the product backlog (or Sprint backlog) we have, then the product owner will organize a group meeting to identify the most important tasks and put them through planning poker game to see how much effort we need to work on the specific tasks. Then the task(s) with highest effort score will be assigned to members equally to make sure everyone is involved in the hardest task(s) and will be active in the contribution of finishing the task(s) within the time-box. The same mechanism will also be applied to tasks with lower and lowest priorities.
+
+Decision making processes
+
+We will solve problems as a team, work as a team and make decisions as a team. The decision making process in our team can be reflected by the figure below:
+
+
+Generally, if the team can reach an agreement after the first round of idea explanation, the decision can be made very quickly. However, it is impossible that the whole team can always thinking like an individual. When disputes or conflicts occurred, we will organize another round of explanation/debating, members holding different attitudes should try their best to persuade the rest of the team. After that, if a common agreement still can not be reached, we will make the decision by voting, the idea wins the majority supports will be selected as the final decision.
