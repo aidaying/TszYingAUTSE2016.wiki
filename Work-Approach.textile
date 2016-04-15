@@ -1,0 +1,25 @@
+Scrum as Work Approach     
+Since our project aims at demonstrating a software development life cycle (SDLC) by doing a case study, so it will be a good idea for us to apply a software development approach which can provide us with a flexible and controllable pathway to process the the project. As a result, Agile methodology can be a suitable option. Agile is a typical software development methodology which sees SDLC as a dynamic, incremental and iterative procedure, it is capable of dealing with the unpredictability which may occur in the project. However, Agile methodology is more like a conceptional framework, and it does not provide us with detailed and sufficient information of the exact actions we need to take to complete a project. Therefore, it is necessary to choose a developing approach which is is based on the conceptions of Agile and can efficiently guide us in the whole process. Finally, we decided to select Scrum approach as it not only inherits the key principles from agile methodology, but also provides the team with a more specific and detailed pathway in terms of project setup/planning, process controlling, team roles assignment and communication efficiency. The advantages to apply Scrum as the work approach can be listed as follows:
+
+
+In Scrum, development process is splitted into several short iterations/sprints(each sprint usually lasts for 2-3 weeks) Therefore, the team can have a more controllable time-boxing for each iteration.   
+In Scrum, there are only three roles; team members, scrum master and product owner. Scrum master guides the whole team and product owner represents the client to ensure product quality. Therefore, the team structure is quite simple and clear without any redundant. As a result, teamwork will be more fluently.
+In each sprint, daily meeting will be applied for each member to report his/her progress and encountered problems. Therefore, the communications among team members are very frequent and rapid. As a result, the team can respond to the unexpectations quickly and each member can have daily updating about the latest project progress (closed-window rule).
+. 
+
+The following 7 key points can give a brief introduction on how we will apply Scrum into the project.
+
+KP #1. The product owner will make a to-do list which is known as “product backlog” based on user requirements and project goals.
+ 
+KP #2. According to the product backlog, we will split the developing process into two controllable sprints. In each sprint, a chunk of the product backlog will be selected as “sprint backlog” and each sprint may last 1-2 weeks.
+ 
+KP #3. During a sprint, we will have daily meeting (Daily Scrum) to check the progress of each member and discuss aroused issues. Each team member will give a short report based on three questions:
+ 
+Q1. What have I done to contribute to the goals of the team today; 
+Q2. What am I going to do to contribute to the goals of the team; 
+Q3. What are the thing which stopping me to move further;
+ 
+KP #4. By the completion of each sprint, our team will organize a retrospective meeting (Sprint Review) to talk about the things done well and not-well, thereby gaining experience from the past sprint to make the next sprint process more smoothly.
+ 
+KP #5. Our Scrum master will try his best to guide the whole team to focus on the goals of the project.
+
