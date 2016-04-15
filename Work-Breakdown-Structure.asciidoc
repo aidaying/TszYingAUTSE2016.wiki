@@ -1,0 +1,52 @@
+Work Breakdown Structure
+ Case study 3 - Indie game development
+
+
+The effort estimation for each task is based on the result of the planning poker (https://www.planningpoker.com/play/game/sibMuMM8) By this game, each member in the team is able to have a chance to express how much effort they are willing to spend for a particular task. In this game, we have used Fibonacci poker card from 0-89, where 0 needs least effort and 89 needs the most effort. However, based on our result, the tasks that have most point are the final deliverables where we cannot produce it until the last sprint. Therefore, Those tasks will be set in the first priority in the last sprint cycle. 
+
+
+
+                                  Duration (Days)   Start Date   Finish Date   Responsible
+1. Project Initiation
+1.1 Form Group                         0.33         05/04/2016   06/04/2016     The Team
+1.2 Group member introduction          0.33         05/04/2016   06/04/2016     The Team
+1.3 Decide group name                  0.33         05/04/2016   06/04/2016     The Team
+1.4 Build up team agreement              1          07/04/2016   08/04/2016     The Team
+1.5 Select case study                  0.33         11/04/2016   12/04/2016     The Team
+2. Project Planning
+2.1 Select developing approach         0.33         11/04/2016   12/04/2016     The Team
+2.2 Produce work breakdown structure     2          11/04/2016   13/04/2016     The Team
+2.3 Estimate efforts                   0.75         13/04/2016   14/04/2016     The Team
+                                       Milestone 1 Completed (15/4/2016) 
+2.4 Make release plan                    1          18/04/2016   19/04/2016   Tsz Ying Chung
+2.5 Create change request form           1          18/04/2016   19/04/2016     Chao Zhang
+2.6 Create Communication Tracking form   1          18/04/2016   19/04/2016     Zihang Wang
+2.7 Identify user requirements           2          20/04/2016   22/04/2016       Hui Li
+2.8 Make product backlog                 1          25/04/2016   26/04/2016       Hui Li
+2.9 Setup Sprint plan                    1          27/04/2016   28/04/2016    Tsz Ying Chung
+2.10 Create Quality Assurance plan       2          29/04/2016   02/05/2016      Zihang Wang
+2.11 Create Version control document     1          03/05/2016   04/05/2016      Zihang Wang
+2.12 Initiate Github page                1          03/05/2016   04/05/2016     Tsz Ying Chung
+3. Project Execution
+3.1 Maintain Group meeting agendas and   10         05/05/2016   19/05/2016      Chao Zhang
+minutes
+3.2 Update Change request Management     10         05/05/2016   19/05/2016       Hui Li
+3.3 Maintain Version Control             10         05/05/2016   19/05/2016     Tsz Ying Chung
+3.4 Case study Research                  5          05/05/2016   10/05/2016       The Team
+3.5 Prepare for next Sprint cycle        1          11/05/2016   12/05/2016     Tsz Ying Chung
+3.5.1 Plan the next Sprint backlog       1          11/05/2016   12/05/2016        Hui Li
+3.5.2 Produce burndown chart after each  1          12/05/2016   13/05/2016      Chao Zhang
+sprint
+3.5.3 Setup task board for each sprint   1          12/05/2016   13/05/2016       Zihang Wang
+3.5.4 Execute tasks for each sprint      3          13/05/2016   19/05/2016        The Team
+3.5.5 Deliver products at the end of     1          14/05/2016   15/05/2016        The Team
+each sprint
+3.5.6 Sprint review                      2          17/05/2016   19/05/2016          Hui Li
+3.6 Update Wiki Page                     6          11/05/2016   19/05/2016         The Team
+3.7 Update Github page                   10         05/05/2016   19/05/2016      Tsz Ying Chung
+3.8 Finish Wiki page (Milestone)                                 19/05/2016
+4. Project Closing
+4.1 Produce Final project report(s)      5          20/05/2016   27/05/2016          The Team
+4.2 Produce Team retrospective           5          20/05/2016   27/05/2016          The Team
+4.3 Produce Individual Retrospective     5          20/05/2016   27/05/2016          The Team
+                                  Final Project Completed (27-5-2016)
